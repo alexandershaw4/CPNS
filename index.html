@@ -33,6 +33,18 @@
   a:hover{text-decoration:underline}
   .cta{display:inline-block;margin-top:10px;border:1px solid var(--rule);padding:10px 14px;border-radius:10px;text-decoration:none;color:var(--text)}
   .cta:hover{border-color:var(--text)}
+  .perspective-intro{margin:0;color:var(--muted)}
+  .perspective-list{margin-top:22px}
+  .perspective{padding:20px;border:1px solid var(--rule);border-radius:12px}
+  .perspective + .perspective{margin-top:16px}
+  .perspective h3{font-size:22px;line-height:1.3;margin:0 0 6px;letter-spacing:-.01em}
+  .perspective h3 a{text-decoration:none}
+  .perspective h3 a:hover{text-decoration:underline}
+  .perspective-subtitle{margin:0 0 10px;color:var(--muted);font-size:16px}
+  .perspective .note{margin:0 0 12px}
+  .perspective-description{margin:0}
+  .perspective .cta{margin-top:16px}
+  .perspective-related{margin:12px 0 0;font-size:14px}
   .note{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--muted);font-size:14px}
   footer{padding:28px 0;border-top:1px solid var(--rule);color:var(--muted);font-size:14px}
   .grid-2{display:grid;grid-template-columns:1fr;gap:8px}
@@ -146,6 +158,7 @@
       <a href="#people">People</a>
       <a href="lab-concepts/">Interactive Concepts Pages</a>
       <a href="#collaborators">Collaborators</a>
+      <a href="#perspectives">Perspectives</a>
       <a href="#publications">Publications</a>
       <a href="#openings">Openings</a>
       <a href="#contact">Contact</a>
@@ -440,6 +453,46 @@
 
 
 
+<section id="perspectives" aria-labelledby="perspectives-heading">
+  <h2 id="perspectives-heading">Theoretical perspectives</h2>
+  <p class="perspective-intro">Essays and conceptual papers exploring the theoretical and philosophical questions connecting mind, brain and intelligent systems.</p>
+
+  <div class="perspective-list">
+    <!-- To add a perspective, copy an article block and update its content, links and matching title IDs. Local PDFs should be kept alongside index.html; hosted papers can use their full URL. -->
+    <article class="perspective" aria-labelledby="everett-title">
+      <h3 id="everett-title"><a href="ActiveInferenceEverett_Shaw2026.pdf" type="application/pdf" target="_blank" rel="noopener">Why one world feels like all there is</a></h3>
+      <p class="perspective-subtitle">Active inference and the phenomenology of an Everettian observer</p>
+      <p class="note">Alexander D. Shaw · 2026 · Essay</p>
+      <p class="perspective-description">An essay exploring why the world we experience feels like the whole of reality, and how active inference, memory and embodied action might help explain this sense of an exclusive world within an Everettian, or many-worlds, universe.</p>
+      <a class="cta" href="ActiveInferenceEverett_Shaw2026.pdf" type="application/pdf" target="_blank" rel="noopener">Read the essay (PDF)</a>
+    </article>
+
+    <article class="perspective" aria-labelledby="world-models-title">
+      <h3 id="world-models-title"><a href="https://zenodo.org/records/21325216" target="_blank" rel="noopener">Active Inference World Models</a></h3>
+      <p class="perspective-subtitle">From Embodied Control to General-Purpose Adaptive Intelligence</p>
+      <p class="note">Lioba C. S. Berndt &amp; Alexander D. Shaw · 2026 · Preprint</p>
+      <p class="perspective-description">Explores how active inference can unite perception, learning and planning within an embodied world model, using semantic priors, evidence from unsuccessful searches and exploratory action to move towards more general forms of adaptive intelligence.</p>
+      <a class="cta" href="https://zenodo.org/records/21325216" target="_blank" rel="noopener">Read the paper on Zenodo</a>
+    </article>
+
+    <article class="perspective" aria-labelledby="polyphonic-title">
+      <h3 id="polyphonic-title"><a href="https://cpnslab.com/PolyphonicIntelligence.pdf" type="application/pdf" target="_blank" rel="noopener">Polyphonic Intelligence</a></h3>
+      <p class="perspective-subtitle">Constraint-Based Emergence, Pluralistic Inference, and Non-Dominating Integration</p>
+      <p class="note">Alexander D. Shaw · 2026 · Perspective</p>
+      <p class="perspective-description">A perspective on intelligence as the coordination of multiple inferential processes, exploring how shared constraints can support coherent behaviour while preserving alternative explanations and limiting the influence of any single process.</p>
+      <a class="cta" href="https://cpnslab.com/PolyphonicIntelligence.pdf" type="application/pdf" target="_blank" rel="noopener">Read the paper (PDF)</a>
+      <p class="perspective-related"><a href="https://cpnslab.com/PolyphonicIntelligenceEquations.pdf" type="application/pdf" target="_blank" rel="noopener">Formalisation &amp; equations (PDF)</a></p>
+    </article>
+
+    <article class="perspective" aria-labelledby="reusable-architecture-title">
+      <h3 id="reusable-architecture-title"><a href="https://cpnslab.com/TowardAReusableArchitectureForIntelligenAgents_Shaw2025.pdf" type="application/pdf" target="_blank" rel="noopener">Toward a reusable architecture for intelligent agents</a></h3>
+      <p class="note">Alexander D. Shaw · 2025 · Perspective</p>
+      <p class="perspective-description">A proposal for active inference agents that can adapt across tasks and environments, drawing on modularity, temporal hierarchy, attention and structure learning to develop generative models that can be reused and revised over time.</p>
+      <a class="cta" href="https://cpnslab.com/TowardAReusableArchitectureForIntelligenAgents_Shaw2025.pdf" type="application/pdf" target="_blank" rel="noopener">Read the paper (PDF)</a>
+    </article>
+  </div>
+</section>
+
 <section id="publications">
 <h2>Publications</h2>
 
@@ -452,10 +505,6 @@
 <h3 class="subhead">Computational & AI Manuscripts</h3>
 <ul class="list">
   <li>
-    <a href="https://zenodo.org/records/21325216" rel="noopener" target="_blank"><u>Active Inference World Models: From Embodied Control to General-Purpose Adaptive Intelligence.</u></a><br>
-    <em>BioRxiv Preprint</em>, 2026.
-  </li>
-  <li>
     <a href="https://zenodo.org/records/20722897" rel="noopener" target="_blank"><u>Coordination Without Command: Active Inference and the Route to Embodied Intelligence.</u></a><br>
     <em>Frontiers in Neurorobotics</em>, 2026.
   </li>
@@ -464,20 +513,8 @@
     <em>BioRxiv Preprint</em>, 2026.
   </li>
   <li>
-    <a href="PolyphonicIntelligence.pdf" rel="noopener" target="_blank"><u>Polyphonic Intelligence: Constraint-Based Emergence, Pluralistic Inference, and Non-Dominating Integration.</u></a><br>
-    <em>BioRxiv Preprint</em>, 2026.
-  </li>
-  <li>
-    <a href="PolyphonicIntelligenceEquations.pdf" rel="noopener" target="_blank"><u>Polyphonic Intelligence: Formalisation &amp; Equations.</u></a><br>
-    <em>Supplementary material</em>.
-  </li>
-  <li>
     <a href="https://doi.org/10.31234/osf.io/p7f3k_v1" rel="noopener" target="_blank"><u>The Embodied Octopus: Distributed Intelligence and Active Inference in a Flexible Body.</u></a><br>
     <em>OSF Preprint</em>, 2026.
-  </li>
-  <li>
-    <a href="TowardAReusableArchitectureForIntelligenAgents_Shaw2025.pdf" rel="noopener" target="_blank"><u>Toward a reusable architecture for intelligent agents.</u></a><br>
-    <em>OSF Preprint</em>, 2025.
   </li>
   <li>
     <a href="https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1917153/full" rel="noopener" target="_blank"><u>A Neuro‑Inspired Computational Framework for AGI: Predictive Coding, Active Inference, and Free Energy Minimisation.</u></a><br>
